@@ -1,6 +1,4 @@
-@import url(https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap")
-
-.work-sans-font {
+@import url(https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap") .work-sans-font {
     font-family: "Work Sans", sans-serif;
     font-optical-sizing: auto;
     font-weight: 400;
@@ -77,8 +75,10 @@
         flex-direction: column;
     }
 
-    .team-img {
-        grid-template-columns: repeat(1, 1fr);
+    .team-img,
+    .fact-container,
+    .sponser-comp {
+        grid-template-columns: 1fr;
     }
 }
 
@@ -118,6 +118,7 @@ main>section {
 }
 
 @media screen and (min-width:576px) and (max-width:992px) {
+
     .teams {
         flex-direction: column;
     }
@@ -125,4 +126,64 @@ main>section {
     .our-features {
         margin-left: 50px auto;
     }
+
+    .sponser-comp {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+.fact {
+    border: 1px solid #FF900E;
+    width: 241px;
+    height: 241px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 180px;
+}
+
+
+.fact-number {
+    font-size: 2.8rem;
+    font-weight: 600;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.fact-word {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.fact-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+
+}
+
+.fact-para {
+    max-width: 540px;
+}
+
+.sponser-info {
+    max-width: 540px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.sponser-comp {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    justify-content: center;
+    gap: 50px;
+
+}
+
+.sponser-comp img {
+    filter: grayscale(100%);
 }
